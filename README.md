@@ -1,11 +1,8 @@
-# Zomato Data Analysis
+# Zomato Exploratory Data Analysis (EDA) Project
 
 ## Project Overview
 
-Exploratory data analysis of a Zomato restaurant dataset using Python.
-The project examines restaurant categories, customer votes, ratings,
-online-ordering and table-booking availability, and approximate cost for
-two people.
+Exploratory data analysis of a Zomato restaurant dataset using Python. The project examines restaurant categories, customer votes, ratings, online-ordering and table-booking availability, and approximate cost for two people.
 
 ## Objectives
 
@@ -67,9 +64,7 @@ The project investigates these questions:
 9.  Do restaurants offering online ordering have higher ratings?
 10. Which restaurant types have more records without online ordering?
 
-Grouped summaries and visualizations---including bar charts, a pie
-chart, a scatter plot, a histogram, a box plot, and a heatmap---are used
-to explore the data.
+Grouped summaries and visualizations---including bar charts, a pie chart, a scatter plot, a histogram, a box plot, and a heatmap are used to explore the data.
 
 ## Key Findings
 
@@ -93,10 +88,4 @@ to explore the data.
 
 ## Conclusion
 
-In this sample, Dining is the largest category and receives the most
-votes, while Buffet has the highest average approximate cost for two.
-The other category has the highest mean rating, though it includes few
-records. Table booking is uncommon, and online-ordering availability is
-associated with higher ratings in this dataset. These findings describe
-only the 148 supplied records and should not be generalized to all
-Zomato restaurants.
+In this sample, Dining is the largest category and receives the most votes, while Buffet has the highest average approximate cost for two. The other category has the highest mean rating, though it includes few records. Table booking is uncommon, and online-ordering availability is associated with higher ratings in this dataset. These findings describe only the 148 supplied records and should not be generalized to all Zomato restaurants.
