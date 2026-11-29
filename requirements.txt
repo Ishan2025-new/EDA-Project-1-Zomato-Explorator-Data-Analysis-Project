@@ -1,0 +1,6 @@
+notebook
+jupyterlab
+numpy
+pandas
+matplotlib
+seaborn
