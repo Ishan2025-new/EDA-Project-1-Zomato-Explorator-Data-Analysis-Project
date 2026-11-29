@@ -89,3 +89,6 @@ Grouped summaries and visualizations---including bar charts, a pie chart, a scat
 ## Conclusion
 
 In this sample, Dining is the largest category and receives the most votes, while Buffet has the highest average approximate cost for two. The other category has the highest mean rating, though it includes few records. Table booking is uncommon, and online-ordering availability is associated with higher ratings in this dataset. These findings describe only the 148 supplied records and should not be generalized to all Zomato restaurants.
+
+# Author
+Rudrashis Chowdhury
